@@ -8,7 +8,7 @@
 
           <picture>
             <img
-              src="https://www.stage72.info/crossing-collection/repo/lg/JPEG/collection_02.jpg"
+              :src="imageBaseUrl + '/lg/JPEG/collection_02.jpg'"
               class="roundimage mb-3 "
               loading="lazy"
             />
@@ -49,6 +49,10 @@ export default {
     }
   },
   computed: {
+    imageBaseUrl() {
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
+    },
     titleParts() {
       if (!this.data.summary) return []
       return this.data.summary.split('*')

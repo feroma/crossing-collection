@@ -7,11 +7,11 @@
         <div class="col-sm-6 order-sm-2">
           <picture>
             <source
-              srcset="https://www.stage72.info/crossing-collection/repo/italy_sm.jpg"
+              :srcset="imageBaseUrl + '/italy_sm.jpg'"
               media="(max-width: 768px)"
             >
             <img
-              src="https://www.stage72.info/crossing-collection/repo/italy.jpg"
+              :src="imageBaseUrl + '/italy.jpg'"
               alt="Italy"
               class="fullimage"
               loading="lazy"
@@ -37,6 +37,12 @@ export default {
     data: {
       type: Object,
       required: true
+    }
+  },
+  computed: {
+    imageBaseUrl() {
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     }
   }
 }

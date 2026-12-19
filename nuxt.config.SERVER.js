@@ -1,5 +1,7 @@
 let development = process.env.NODE_ENV !== 'production'
-let base = development ? '/' : '/'
+let base = '/'
+// Immagini in static/photos: in locale servite dal dev server, in produzione dal dominio del sito
+let imageBaseUrl = development ? '/photos' : 'https://www.crossingcollection.com/photos'
 
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
@@ -29,7 +31,7 @@ export default {
       {hid: 'og:type', property: 'og:type', content: 'website'},
       {hid: 'og:title', property: 'og:title', content: 'Crossing Collection - Luxury Hotels, Villas & Yacht Experiences in Italy'},
       {hid: 'og:description', property: 'og:description', content: 'Discover Crossing Collection: exclusive boutique hotels in Milan and Rome, luxury villa in Sicily, and premium yacht experiences in the Mediterranean.'},
-      {hid: 'og:image', property: 'og:image', content: 'https://www.stage72.info/crossing-collection/repo/crossing_collection.jpg'},
+      {hid: 'og:image', property: 'og:image', content: 'https://www.crossingcollection.com/photos/crossing_collection.jpg'},
       {hid: 'og:image:width', property: 'og:image:width', content: '1200'},
       {hid: 'og:image:height', property: 'og:image:height', content: '630'},
       {hid: 'og:image:alt', property: 'og:image:alt', content: 'Crossing Collection luxury accommodations across Italy'},
@@ -42,7 +44,7 @@ export default {
       {hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image'},
       {hid: 'twitter:title', name: 'twitter:title', content: 'Crossing Collection - Luxury Hotels, Villas & Yacht Experiences in Italy'},
       {hid: 'twitter:description', name: 'twitter:description', content: 'Discover Crossing Collection: exclusive boutique hotels in Milan and Rome, luxury villa in Sicily, and premium yacht experiences in the Mediterranean.'},
-      {hid: 'twitter:image', name: 'twitter:image', content: 'https://www.stage72.info/crossing-collection/repo/crossing_collection.jpg'},
+      {hid: 'twitter:image', name: 'twitter:image', content: 'https://www.crossingcollection.com/photos/crossing_collection.jpg'},
       {hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Crossing Collection luxury accommodations across Italy'},
 
       // Additional SEO
@@ -116,6 +118,9 @@ export default {
     baseURL: '/'
   },
   //target: 'static',
+  env: {
+    imageBaseUrl
+  },
   router: {
     base
   },
