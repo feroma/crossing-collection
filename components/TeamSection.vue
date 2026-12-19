@@ -23,6 +23,7 @@
                     <div class="staff-header">
                       <img
                         :src="person.icon"
+                        alt=""
                         class="icon"
                       />
                       <div>
@@ -63,6 +64,7 @@
                     <div class="staff-header">
                       <img
                         :src="person.icon"
+                        alt=""
                         class="icon"
                       />
                       <div>

@@ -193,28 +193,28 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/manzoni_meta.jpg',
         mobile: IMG + '/sm/JPEG/manzoni_meta.jpg',
-        alt: 'Crossing Manzoni boutique Lodging facade in Milan'
+        alt: 'Bright bedroom with green velvet headboard and antique wardrobe at Crossing Manzoni, Milan'
       },
       gallery: [
         {
           desktop: IMG + '/lg/JPEG/manzoni_01.jpg',
           mobile: IMG + '/sm/JPEG/manzoni_01.jpg',
-          alt: 'Crossing Manzoni boutique hotel bedroom with exposed wooden beams, charcoal walls, golden circular pendant light and designer desk area'
+          alt: 'Chat & Relax Area with white bouclé sofa and wooden folding chair at Crossing Manzoni, Milan'
         },
         {
           desktop: IMG + '/lg/JPEG/manzoni_02.jpg',
           mobile: IMG + '/sm/JPEG/manzoni_02.jpg',
-          alt: 'Crossing Manzoni stylish seating area detail featuring contemporary gray armchair, curated books including "A Man & His Watch", and artistic coral sculpture'
+          alt: 'Bathroom with dark stone basin, round mirror and black wall lamp at Crossing Manzoni, Milan'
         },
         {
           desktop: IMG + '/lg/JPEG/manzoni_03.jpg',
           mobile: IMG + '/sm/JPEG/manzoni_03.jpg',
-          alt: 'Crossing Manzoni bedroom featuring illuminated vertical slat headboard design with architectural lighting and luxurious white bedding'
+          alt: 'Bedroom with grey walls and French window onto a Milan balcony at Crossing Manzoni'
         },
         {
           desktop: IMG + '/lg/JPEG/manzoni_04.jpg',
           mobile: IMG + '/sm/JPEG/manzoni_04.jpg',
-          alt: 'Crossing Manzoni guest lifestyle moment showing woman in felt hat enjoying coffee in plush white bathrobe with elegant classical artwork backdrop'
+          alt: 'Books about Milan on an antique wooden cabinet with eucalyptus at Crossing Manzoni'
         }
       ]
     },
@@ -226,28 +226,28 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/condotti_meta.jpg',
         mobile: IMG + '/sm/JPEG/condotti_meta.jpg',
-        alt: 'Crossing Condotti boutique Lodging entrance near Via dei Condotti in Rome'
+        alt: 'Bedroom with long curtains, Eames rocking chair and antique portrait at Crossing Condotti, Rome'
       },
       gallery: [
         {
           desktop: IMG + '/lg/JPEG/condotti_01.jpg',
           mobile: IMG + '/sm/JPEG/condotti_01.jpg',
-          alt: 'Crossing Condotti duplex suite with dramatic green walls, natural fiber staircase runner, modern yellow velvet sofa and botanical artwork'
+          alt: 'Carrozze room with dark walls, exposed beams and pendant lamp at Crossing Condotti, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/condotti_02.jpg',
           mobile: IMG + '/sm/JPEG/condotti_02.jpg',
-          alt: 'Crossing Condotti sleek black kitchen with hanging white ceramic cups, fresh Italian ingredients, eucalyptus branches and open cookbook'
+          alt: 'Grey armchairs with red sculpture, decorative branch and design books at Crossing Condotti, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/condotti_03.jpg',
           mobile: IMG + '/sm/JPEG/condotti_03.jpg',
-          alt: 'Crossing Condotti elegant living room with golden yellow velvet sofa, framed classical landscapes, design elephant sculpture and vintage tile detail'
+          alt: 'Bed in front of an arched window with wooden shutter at Crossing Condotti, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/condotti_04.jpg',
           mobile: IMG + '/sm/JPEG/condotti_04.jpg',
-          alt: 'Crossing Condotti sophisticated console styling on sage green wall with white pearl beaded cactus sculpture, botanical arrangements and design books'
+          alt: 'Woman in a felt hat and white bathrobe drinking coffee at Crossing Condotti, Rome'
         }
       ]
     },
@@ -259,28 +259,28 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/corso_meta.jpg',
         mobile: IMG + '/sm/JPEG/corso_meta.jpg',
-        alt: 'Crossing Corso luxury apartment building exterior in central Rome'
+        alt: 'Mezzanine sofa with orange cushions and green walls at Crossing Corso, Rome'
       },
       gallery: [
         {
           desktop: IMG + '/lg/JPEG/corso_01.jpg',
           mobile: IMG + '/sm/JPEG/corso_01.jpg',
-          alt: 'Crossing Corso apartment minimalist living area with Danish cord lounge chair, cream bouclé sofa, brass accents and view of Roman architecture'
+          alt: 'Living room with ochre velvet sofa, framed prints and Eames elephant at Crossing Corso, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/corso_02.jpg',
           mobile: IMG + '/sm/JPEG/corso_02.jpg',
-          alt: 'Crossing Corso modern bathroom featuring black stone vanity, circular mirror, brass fixtures and architectural glass shower partition'
+          alt: 'Antique chest of drawers with Papuan shell necklace and white pendant lamps at Crossing Corso, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/corso_03.jpg',
           mobile: IMG + '/sm/JPEG/corso_03.jpg',
-          alt: 'Crossing Corso bedroom with French doors opening to classic Roman balcony, neutral tones, modern lighting and traditional Italian shutters'
+          alt: 'Staircase up to the green mezzanine above the living room at Crossing Corso, Rome'
         },
         {
           desktop: IMG + '/lg/JPEG/corso_04.jpg',
           mobile: IMG + '/sm/JPEG/corso_04.jpg',
-          alt: 'Crossing Corso elegant detail shot of design books including Milan guide on reflective surface with eucalyptus branches and natural lighting'
+          alt: 'Charcoal kitchen with hanging white cups, open cookbook and fresh vegetables at Crossing Corso, Rome'
         }
       ]
     },
@@ -292,33 +292,33 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/rock_meta.jpg',
         mobile: IMG + '/sm/JPEG/rock_meta.jpg',
-        alt: 'Crossing The Rock luxury villa overlooking the Mediterranean Sea in Sicily'
+        alt: 'Seafront pool, palms and garden overlooking the Ionian Sea at Crossing the Rock, Sicily'
       },
       gallery: [
         {
           desktop: IMG + '/lg/JPEG/rock_01.jpg',
           mobile: IMG + '/sm/JPEG/rock_01.jpg',
-          alt: 'Crossing The Rock villa master bedroom with ornate baroque crystal chandelier, panoramic Mediterranean sea views and classic Sicilian elegance'
+          alt: 'Drawing room with white sofas, wrought-iron chandelier and sea view at Crossing the Rock, Sicily'
         },
         {
           desktop: IMG + '/lg/JPEG/rock_02.jpg',
           mobile: IMG + '/sm/JPEG/rock_02.jpg',
-          alt: 'Crossing The Rock aerial view showcasing infinity pool, lush tropical gardens with palm trees and direct Mediterranean coastline access'
+          alt: 'Bright bedroom with chandelier, antique wardrobe and French window onto the sea at Crossing the Rock, Sicily'
         },
         {
           desktop: IMG + '/lg/JPEG/rock_03.jpg',
           mobile: IMG + '/sm/JPEG/rock_03.jpg',
-          alt: 'Crossing The Rock dramatic pool terrace with guest in flowing red dress and historic Sicilian watchtower rising from volcanic rock formation'
+          alt: 'Garden with palms, lawn and seafront pool on the lava coast at Crossing the Rock, Sicily'
         },
         {
           desktop: IMG + '/lg/JPEG/rock_04.jpg',
           mobile: IMG + '/sm/JPEG/rock_04.jpg',
-          alt: 'Crossing The Rock contemporary outdoor lounge area with modern white pergola, guest relaxing with Mediterranean views and ancient tower backdrop'
+          alt: 'Woman in a red dress by the seafront pool and lava-stone tower at Crossing the Rock, Sicily'
         },
         {
           desktop: IMG + '/lg/JPEG/rock_05.jpg',
           mobile: IMG + '/sm/JPEG/rock_05.jpg',
-          alt: 'Crossing The Rock formal living room featuring white marble floors, ornate fireplace, antique paintings, crystal chandelier and sea view terrace'
+          alt: 'Guest on a canopy daybed overlooking the sea and lava-stone tower at Crossing the Rock, Sicily'
         }
       ]
     },
@@ -330,33 +330,33 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/sea_meta.jpg',
         mobile: IMG + '/sm/JPEG/sea_meta.jpg',
-        alt: 'Crossing The Sea luxury yacht sailing in the crystal-clear Mediterranean waters'
+        alt: 'Aerial view of sailing yachts anchored in a turquoise bay, Crossing the Sea'
       },
       gallery: [
         {
           desktop: IMG + '/lg/JPEG/sea_01.jpg',
           mobile: IMG + '/sm/JPEG/sea_01.jpg',
-          alt: 'Crossing The Sea authentic family sailing moment with children learning to operate yacht winches and rigging on sparkling Mediterranean waters'
+          alt: 'Aerial view of sailing yachts anchored in a turquoise bay surrounded by forest, Crossing the Sea'
         },
         {
           desktop: IMG + '/lg/JPEG/sea_02.jpg',
           mobile: IMG + '/sm/JPEG/sea_02.jpg',
-          alt: 'Crossing The Sea yacht al fresco dining setup with fresh herbs, wine bottle, blue glassware and Mediterranean culinary spread at sea'
+          alt: 'Blue perforated shade sails and cushions on a sandy beach, Crossing the Sea'
         },
         {
           desktop: IMG + '/lg/JPEG/sea_03.jpg',
           mobile: IMG + '/sm/JPEG/sea_03.jpg',
-          alt: 'Crossing The Sea aerial view of sailing yacht anchored in pristine turquoise bay surrounded by forested hills and other pleasure craft'
+          alt: 'Cockpit table laid with pineapple glasses, sea urchins and yellow plates on a yacht, Crossing the Sea'
         },
         {
           desktop: IMG + '/lg/JPEG/sea_04.jpg',
           mobile: IMG + '/sm/JPEG/sea_04.jpg',
-          alt: 'Crossing The Sea luxury beach setup with perforated blue shade sails, coordinated cushions and pineapple refreshment on pristine sand'
+          alt: 'Two boys working the winch on a sailing yacht, Crossing the Sea family sailing'
         },
         {
           desktop: IMG + '/lg/JPEG/sea_05.jpg',
           mobile: IMG + '/sm/JPEG/sea_05.jpg',
-          alt: 'Crossing The Sea yacht deck lifestyle featuring pineapple-shaped cocktail glasses, fresh sea urchins, yellow dinnerware and Mediterranean entertaining'
+          alt: 'Lunch with wine and blue glasses laid at the helm of a sailing yacht, Crossing the Sea'
         }
       ]
     }
@@ -371,7 +371,7 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/condotti_thumb.jpg',
         mobile: IMG + '/sm/JPEG/condotti_thumb.jpg',
-        alt: 'Crossing Condotti & Corso - Main view'
+        alt: 'Bedroom with long curtains and Eames rocking chair at Crossing Condotti, Rome'
       }
     },
     {
@@ -381,7 +381,7 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/manzoni_thumb.jpg',
         mobile: IMG + '/sm/JPEG/manzoni_thumb.jpg',
-        alt: 'Crossing Manzoni - Main view'
+        alt: 'Bright bedroom with green velvet headboard and antique wardrobe at Crossing Manzoni, Milan'
       }
     },
     {
@@ -391,7 +391,7 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/rock_thumb.jpg',
         mobile: IMG + '/sm/JPEG/rock_thumb.jpg',
-        alt: 'Crossing The Rock - Main view'
+        alt: 'Seafront pool and palm garden overlooking the sea at Crossing the Rock, Sicily'
       }
     },
     {
@@ -401,7 +401,7 @@ export const state = () => ({
       mainImage: {
         desktop: IMG + '/lg/JPEG/sea_thumb.jpg',
         mobile: IMG + '/sm/JPEG/sea_thumb.jpg',
-        alt: 'Crossing The Sea - Main view'
+        alt: 'Sailing yachts anchored in a turquoise bay, Crossing the Sea'
       }
     }
   ],

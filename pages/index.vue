@@ -67,7 +67,7 @@
             >
             <img
               :src="imageBaseUrl + '/lg/JPEG/collection_01.jpg'"
-              alt="Welcome to Crossing Collection"
+              alt="Welcome to Crossing Collection: interiors magazine and coffee on white bed linen"
               class="fullimage"
               loading="lazy"
             >

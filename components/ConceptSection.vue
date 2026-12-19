@@ -9,6 +9,7 @@
           <picture>
             <img
               :src="imageBaseUrl + '/lg/JPEG/collection_02.jpg'"
+              alt="Woman admiring a marble sculpture in a frescoed Italian gallery"
               class="roundimage mb-3 "
               loading="lazy"
             />

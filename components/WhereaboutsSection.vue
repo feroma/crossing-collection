@@ -12,7 +12,7 @@
             >
             <img
               :src="imageBaseUrl + '/italy.jpg'"
-              alt="Italy"
+              alt="Map of Italy with the Crossing Collection destinations: Milan, Rome, Sicily and the Northern Sporades"
               class="fullimage"
               loading="lazy"
             >
