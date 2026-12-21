@@ -62,12 +62,12 @@
 
           <picture>
             <source
-              srcset="https://www.stage72.info/crossing-collection/repo/sm/JPEG/collection_01.jpg"
+              :srcset="imageBaseUrl + '/sm/JPEG/collection_01.jpg'"
               media="(max-width: 768px)"
             >
             <img
-              src="https://www.stage72.info/crossing-collection/repo/lg/JPEG/collection_01.jpg"
-              alt="Welcome to Crossing Collection"
+              :src="imageBaseUrl + '/lg/JPEG/collection_01.jpg'"
+              alt="Welcome to Crossing Collection: interiors magazine and coffee on white bed linen"
               class="fullimage"
               loading="lazy"
             >
@@ -243,6 +243,10 @@ export default {
   },
 
   computed: {
+    imageBaseUrl() {
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
+    },
     ...mapGetters([
       'siteConfig',
       'getSectionById',
